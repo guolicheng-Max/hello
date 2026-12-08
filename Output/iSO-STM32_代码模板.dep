@@ -1,0 +1,177 @@
+Dependencies for Project 'iSO-STM32', Target '´úÂëÄ£°å': (DO NOT MODIFY !)
+CompilerVersion: 6240000::V6.24::ARMCLANG
+F (..\..\Libraries\CMSIS\startup\startup_stm32f10x_hd.s)(0x536651D0)(--target=arm-arm-none-eabi -mcpu=cortex-m3 -masm=auto  -Wa,armasm,--diag_suppress=A1950W -c-gdwarf-4 -Wa,armasm,--pd,"__MICROLIB SETA 1" -Wa,armasm,--pd,"__EVAL SETA 1"-IC:/Users/21541/AppData/Local/Arm/Packs/Keil/STM32F1xx_DFP/2.4.1/Device/Include-Wa,armasm,--pd,"__UVISION_VERSION SETA 543" -Wa,armasm,--pd,"STM32F10X_HD SETA 1"-o ../../output/startup_stm32f10x_hd.o)
+F (..\..\Libraries\CMSIS\core_cm3.h)(0x536651D0)()
+F (..\..\Libraries\CMSIS\stm32f10x.h)(0x536651D0)()
+F (..\..\Libraries\CMSIS\system_stm32f10x.c)(0x536651D0)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m3 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__EVAL -D__MICROLIB -gdwarf-4 -O0 -ffunction-sections -I ../../Libraries/CMSIS -I ../../User -I ../../Libraries/FWlib/inc -I ../../User/Led -I ../../User/SysTick -I ../../User/usart -I ../../User/ds18b20 -I ../../User/Key -I ../../User/beep -I ../../User/lcd-IC:/Users/21541/AppData/Local/Arm/Packs/Keil/STM32F1xx_DFP/2.4.1/Device/Include-D__UVISION_VERSION="543" -DSTM32F10X_HD -DSTM32F10X_HD -DUSE_STDPERIPH_DRIVER-o ../../output/system_stm32f10x.o -MMD)
+I (..\..\Libraries\CMSIS\stm32f10x.h)(0x536651D0)
+I (..\..\Libraries\CMSIS\core_cm3.h)(0x536651D0)
+I (..\..\Libraries\CMSIS\system_stm32f10x.h)(0x536651D0)
+I (..\..\User\stm32f10x_conf.h)(0x558E69F8)
+I (..\..\Libraries\FWlib\inc\stm32f10x_adc.h)(0x536651D0)
+I (..\..\Libraries\FWlib\inc\stm32f10x_bkp.h)(0x536651D0)
+I (..\..\Libraries\FWlib\inc\stm32f10x_can.h)(0x536651D0)
+I (..\..\Libraries\FWlib\inc\stm32f10x_cec.h)(0x536651D0)
+I (..\..\Libraries\FWlib\inc\stm32f10x_crc.h)(0x536651D0)
+I (..\..\Libraries\FWlib\inc\stm32f10x_dac.h)(0x536651D0)
+I (..\..\Libraries\FWlib\inc\stm32f10x_dbgmcu.h)(0x536651D0)
+I (..\..\Libraries\FWlib\inc\stm32f10x_dma.h)(0x536651D0)
+I (..\..\Libraries\FWlib\inc\stm32f10x_exti.h)(0x536651D0)
+I (..\..\Libraries\FWlib\inc\stm32f10x_flash.h)(0x536651D0)
+I (..\..\Libraries\FWlib\inc\stm32f10x_fsmc.h)(0x536651D0)
+I (..\..\Libraries\FWlib\inc\stm32f10x_gpio.h)(0x536651D0)
+I (..\..\Libraries\FWlib\inc\stm32f10x_i2c.h)(0x536651D0)
+I (..\..\Libraries\FWlib\inc\stm32f10x_iwdg.h)(0x536651D0)
+I (..\..\Libraries\FWlib\inc\stm32f10x_pwr.h)(0x536651D0)
+I (..\..\Libraries\FWlib\inc\stm32f10x_rcc.h)(0x536651D0)
+I (..\..\Libraries\FWlib\inc\stm32f10x_rtc.h)(0x536651D0)
+I (..\..\Libraries\FWlib\inc\stm32f10x_sdio.h)(0x536651D0)
+I (..\..\Libraries\FWlib\inc\stm32f10x_spi.h)(0x536651D0)
+I (..\..\Libraries\FWlib\inc\stm32f10x_tim.h)(0x536651D0)
+I (..\..\Libraries\FWlib\inc\stm32f10x_usart.h)(0x536651D0)
+I (..\..\Libraries\FWlib\inc\stm32f10x_wwdg.h)(0x536651D0)
+I (..\..\Libraries\FWlib\inc\misc.h)(0x536651D0)
+F (..\..\Libraries\CMSIS\system_stm32f10x.h)(0x536651D0)()
+F (..\..\Libraries\FWlib\src\misc.c)(0x536651D0)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m3 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__EVAL -D__MICROLIB -gdwarf-4 -O0 -ffunction-sections -I ../../Libraries/CMSIS -I ../../User -I ../../Libraries/FWlib/inc -I ../../User/Led -I ../../User/SysTick -I ../../User/usart -I ../../User/ds18b20 -I ../../User/Key -I ../../User/beep -I ../../User/lcd-IC:/Users/21541/AppData/Local/Arm/Packs/Keil/STM32F1xx_DFP/2.4.1/Device/Include-D__UVISION_VERSION="543" -DSTM32F10X_HD -DSTM32F10X_HD -DUSE_STDPERIPH_DRIVER-o ../../output/misc.o -MMD)
+I (..\..\Libraries\FWlib\inc\misc.h)(0x536651D0)
+I (..\..\Libraries\CMSIS\stm32f10x.h)(0x536651D0)
+I (..\..\Libraries\CMSIS\core_cm3.h)(0x536651D0)
+I (..\..\Libraries\CMSIS\system_stm32f10x.h)(0x536651D0)
+I (..\..\User\stm32f10x_conf.h)(0x558E69F8)
+I (..\..\Libraries\FWlib\inc\stm32f10x_adc.h)(0x536651D0)
+I (..\..\Libraries\FWlib\inc\stm32f10x_bkp.h)(0x536651D0)
+I (..\..\Libraries\FWlib\inc\stm32f10x_can.h)(0x536651D0)
+I (..\..\Libraries\FWlib\inc\stm32f10x_cec.h)(0x536651D0)
+I (..\..\Libraries\FWlib\inc\stm32f10x_crc.h)(0x536651D0)
+I (..\..\Libraries\FWlib\inc\stm32f10x_dac.h)(0x536651D0)
+I (..\..\Libraries\FWlib\inc\stm32f10x_dbgmcu.h)(0x536651D0)
+I (..\..\Libraries\FWlib\inc\stm32f10x_dma.h)(0x536651D0)
+I (..\..\Libraries\FWlib\inc\stm32f10x_exti.h)(0x536651D0)
+I (..\..\Libraries\FWlib\inc\stm32f10x_flash.h)(0x536651D0)
+I (..\..\Libraries\FWlib\inc\stm32f10x_fsmc.h)(0x536651D0)
+I (..\..\Libraries\FWlib\inc\stm32f10x_gpio.h)(0x536651D0)
+I (..\..\Libraries\FWlib\inc\stm32f10x_i2c.h)(0x536651D0)
+I (..\..\Libraries\FWlib\inc\stm32f10x_iwdg.h)(0x536651D0)
+I (..\..\Libraries\FWlib\inc\stm32f10x_pwr.h)(0x536651D0)
+I (..\..\Libraries\FWlib\inc\stm32f10x_rcc.h)(0x536651D0)
+I (..\..\Libraries\FWlib\inc\stm32f10x_rtc.h)(0x536651D0)
+I (..\..\Libraries\FWlib\inc\stm32f10x_sdio.h)(0x536651D0)
+I (..\..\Libraries\FWlib\inc\stm32f10x_spi.h)(0x536651D0)
+I (..\..\Libraries\FWlib\inc\stm32f10x_tim.h)(0x536651D0)
+I (..\..\Libraries\FWlib\inc\stm32f10x_usart.h)(0x536651D0)
+I (..\..\Libraries\FWlib\inc\stm32f10x_wwdg.h)(0x536651D0)
+F (..\..\Libraries\FWlib\src\stm32f10x_gpio.c)(0x536651D0)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m3 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__EVAL -D__MICROLIB -gdwarf-4 -O0 -ffunction-sections -I ../../Libraries/CMSIS -I ../../User -I ../../Libraries/FWlib/inc -I ../../User/Led -I ../../User/SysTick -I ../../User/usart -I ../../User/ds18b20 -I ../../User/Key -I ../../User/beep -I ../../User/lcd-IC:/Users/21541/AppData/Local/Arm/Packs/Keil/STM32F1xx_DFP/2.4.1/Device/Include-D__UVISION_VERSION="543" -DSTM32F10X_HD -DSTM32F10X_HD -DUSE_STDPERIPH_DRIVER-o ../../output/stm32f10x_gpio.o -MMD)
+I (..\..\Libraries\FWlib\inc\stm32f10x_gpio.h)(0x536651D0)
+I (..\..\Libraries\CMSIS\stm32f10x.h)(0x536651D0)
+I (..\..\Libraries\CMSIS\core_cm3.h)(0x536651D0)
+I (..\..\Libraries\CMSIS\system_stm32f10x.h)(0x536651D0)
+I (..\..\User\stm32f10x_conf.h)(0x558E69F8)
+I (..\..\Libraries\FWlib\inc\stm32f10x_adc.h)(0x536651D0)
+I (..\..\Libraries\FWlib\inc\stm32f10x_bkp.h)(0x536651D0)
+I (..\..\Libraries\FWlib\inc\stm32f10x_can.h)(0x536651D0)
+I (..\..\Libraries\FWlib\inc\stm32f10x_cec.h)(0x536651D0)
+I (..\..\Libraries\FWlib\inc\stm32f10x_crc.h)(0x536651D0)
+I (..\..\Libraries\FWlib\inc\stm32f10x_dac.h)(0x536651D0)
+I (..\..\Libraries\FWlib\inc\stm32f10x_dbgmcu.h)(0x536651D0)
+I (..\..\Libraries\FWlib\inc\stm32f10x_dma.h)(0x536651D0)
+I (..\..\Libraries\FWlib\inc\stm32f10x_exti.h)(0x536651D0)
+I (..\..\Libraries\FWlib\inc\stm32f10x_flash.h)(0x536651D0)
+I (..\..\Libraries\FWlib\inc\stm32f10x_fsmc.h)(0x536651D0)
+I (..\..\Libraries\FWlib\inc\stm32f10x_i2c.h)(0x536651D0)
+I (..\..\Libraries\FWlib\inc\stm32f10x_iwdg.h)(0x536651D0)
+I (..\..\Libraries\FWlib\inc\stm32f10x_pwr.h)(0x536651D0)
+I (..\..\Libraries\FWlib\inc\stm32f10x_rcc.h)(0x536651D0)
+I (..\..\Libraries\FWlib\inc\stm32f10x_rtc.h)(0x536651D0)
+I (..\..\Libraries\FWlib\inc\stm32f10x_sdio.h)(0x536651D0)
+I (..\..\Libraries\FWlib\inc\stm32f10x_spi.h)(0x536651D0)
+I (..\..\Libraries\FWlib\inc\stm32f10x_tim.h)(0x536651D0)
+I (..\..\Libraries\FWlib\inc\stm32f10x_usart.h)(0x536651D0)
+I (..\..\Libraries\FWlib\inc\stm32f10x_wwdg.h)(0x536651D0)
+I (..\..\Libraries\FWlib\inc\misc.h)(0x536651D0)
+F (..\..\Libraries\FWlib\src\stm32f10x_rcc.c)(0x536651D0)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m3 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__EVAL -D__MICROLIB -gdwarf-4 -O0 -ffunction-sections -I ../../Libraries/CMSIS -I ../../User -I ../../Libraries/FWlib/inc -I ../../User/Led -I ../../User/SysTick -I ../../User/usart -I ../../User/ds18b20 -I ../../User/Key -I ../../User/beep -I ../../User/lcd-IC:/Users/21541/AppData/Local/Arm/Packs/Keil/STM32F1xx_DFP/2.4.1/Device/Include-D__UVISION_VERSION="543" -DSTM32F10X_HD -DSTM32F10X_HD -DUSE_STDPERIPH_DRIVER-o ../../output/stm32f10x_rcc.o -MMD)
+I (..\..\Libraries\FWlib\inc\stm32f10x_rcc.h)(0x536651D0)
+I (..\..\Libraries\CMSIS\stm32f10x.h)(0x536651D0)
+I (..\..\Libraries\CMSIS\core_cm3.h)(0x536651D0)
+I (..\..\Libraries\CMSIS\system_stm32f10x.h)(0x536651D0)
+I (..\..\User\stm32f10x_conf.h)(0x558E69F8)
+I (..\..\Libraries\FWlib\inc\stm32f10x_adc.h)(0x536651D0)
+I (..\..\Libraries\FWlib\inc\stm32f10x_bkp.h)(0x536651D0)
+I (..\..\Libraries\FWlib\inc\stm32f10x_can.h)(0x536651D0)
+I (..\..\Libraries\FWlib\inc\stm32f10x_cec.h)(0x536651D0)
+I (..\..\Libraries\FWlib\inc\stm32f10x_crc.h)(0x536651D0)
+I (..\..\Libraries\FWlib\inc\stm32f10x_dac.h)(0x536651D0)
+I (..\..\Libraries\FWlib\inc\stm32f10x_dbgmcu.h)(0x536651D0)
+I (..\..\Libraries\FWlib\inc\stm32f10x_dma.h)(0x536651D0)
+I (..\..\Libraries\FWlib\inc\stm32f10x_exti.h)(0x536651D0)
+I (..\..\Libraries\FWlib\inc\stm32f10x_flash.h)(0x536651D0)
+I (..\..\Libraries\FWlib\inc\stm32f10x_fsmc.h)(0x536651D0)
+I (..\..\Libraries\FWlib\inc\stm32f10x_gpio.h)(0x536651D0)
+I (..\..\Libraries\FWlib\inc\stm32f10x_i2c.h)(0x536651D0)
+I (..\..\Libraries\FWlib\inc\stm32f10x_iwdg.h)(0x536651D0)
+I (..\..\Libraries\FWlib\inc\stm32f10x_pwr.h)(0x536651D0)
+I (..\..\Libraries\FWlib\inc\stm32f10x_rtc.h)(0x536651D0)
+I (..\..\Libraries\FWlib\inc\stm32f10x_sdio.h)(0x536651D0)
+I (..\..\Libraries\FWlib\inc\stm32f10x_spi.h)(0x536651D0)
+I (..\..\Libraries\FWlib\inc\stm32f10x_tim.h)(0x536651D0)
+I (..\..\Libraries\FWlib\inc\stm32f10x_usart.h)(0x536651D0)
+I (..\..\Libraries\FWlib\inc\stm32f10x_wwdg.h)(0x536651D0)
+I (..\..\Libraries\FWlib\inc\misc.h)(0x536651D0)
+F (..\..\User\main.c)(0x6B17ED5D)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m3 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__EVAL -D__MICROLIB -gdwarf-4 -O0 -ffunction-sections -I ../../Libraries/CMSIS -I ../../User -I ../../Libraries/FWlib/inc -I ../../User/Led -I ../../User/SysTick -I ../../User/usart -I ../../User/ds18b20 -I ../../User/Key -I ../../User/beep -I ../../User/lcd-IC:/Users/21541/AppData/Local/Arm/Packs/Keil/STM32F1xx_DFP/2.4.1/Device/Include-D__UVISION_VERSION="543" -DSTM32F10X_HD -DSTM32F10X_HD -DUSE_STDPERIPH_DRIVER-o ../../output/main.o -MMD)
+I (..\..\Libraries\CMSIS\stm32f10x.h)(0x536651D0)
+I (..\..\Libraries\CMSIS\core_cm3.h)(0x536651D0)
+I (..\..\Libraries\CMSIS\system_stm32f10x.h)(0x536651D0)
+I (..\..\User\stm32f10x_conf.h)(0x558E69F8)
+I (..\..\Libraries\FWlib\inc\stm32f10x_adc.h)(0x536651D0)
+I (..\..\Libraries\FWlib\inc\stm32f10x_bkp.h)(0x536651D0)
+I (..\..\Libraries\FWlib\inc\stm32f10x_can.h)(0x536651D0)
+I (..\..\Libraries\FWlib\inc\stm32f10x_cec.h)(0x536651D0)
+I (..\..\Libraries\FWlib\inc\stm32f10x_crc.h)(0x536651D0)
+I (..\..\Libraries\FWlib\inc\stm32f10x_dac.h)(0x536651D0)
+I (..\..\Libraries\FWlib\inc\stm32f10x_dbgmcu.h)(0x536651D0)
+I (..\..\Libraries\FWlib\inc\stm32f10x_dma.h)(0x536651D0)
+I (..\..\Libraries\FWlib\inc\stm32f10x_exti.h)(0x536651D0)
+I (..\..\Libraries\FWlib\inc\stm32f10x_flash.h)(0x536651D0)
+I (..\..\Libraries\FWlib\inc\stm32f10x_fsmc.h)(0x536651D0)
+I (..\..\Libraries\FWlib\inc\stm32f10x_gpio.h)(0x536651D0)
+I (..\..\Libraries\FWlib\inc\stm32f10x_i2c.h)(0x536651D0)
+I (..\..\Libraries\FWlib\inc\stm32f10x_iwdg.h)(0x536651D0)
+I (..\..\Libraries\FWlib\inc\stm32f10x_pwr.h)(0x536651D0)
+I (..\..\Libraries\FWlib\inc\stm32f10x_rcc.h)(0x536651D0)
+I (..\..\Libraries\FWlib\inc\stm32f10x_rtc.h)(0x536651D0)
+I (..\..\Libraries\FWlib\inc\stm32f10x_sdio.h)(0x536651D0)
+I (..\..\Libraries\FWlib\inc\stm32f10x_spi.h)(0x536651D0)
+I (..\..\Libraries\FWlib\inc\stm32f10x_tim.h)(0x536651D0)
+I (..\..\Libraries\FWlib\inc\stm32f10x_usart.h)(0x536651D0)
+I (..\..\Libraries\FWlib\inc\stm32f10x_wwdg.h)(0x536651D0)
+I (..\..\Libraries\FWlib\inc\misc.h)(0x536651D0)
+I (..\..\User\beep\beep.h)(0x6B17ED54)
+F (..\..\User\beep\beep.c)(0x6B17ED59)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m3 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__EVAL -D__MICROLIB -gdwarf-4 -O0 -ffunction-sections -I ../../Libraries/CMSIS -I ../../User -I ../../Libraries/FWlib/inc -I ../../User/Led -I ../../User/SysTick -I ../../User/usart -I ../../User/ds18b20 -I ../../User/Key -I ../../User/beep -I ../../User/lcd-IC:/Users/21541/AppData/Local/Arm/Packs/Keil/STM32F1xx_DFP/2.4.1/Device/Include-D__UVISION_VERSION="543" -DSTM32F10X_HD -DSTM32F10X_HD -DUSE_STDPERIPH_DRIVER-o ../../output/beep.o -MMD)
+I (..\..\User\beep\beep.h)(0x6B17ED54)
+I (..\..\Libraries\CMSIS\stm32f10x.h)(0x536651D0)
+I (..\..\Libraries\CMSIS\core_cm3.h)(0x536651D0)
+I (..\..\Libraries\CMSIS\system_stm32f10x.h)(0x536651D0)
+I (..\..\User\stm32f10x_conf.h)(0x558E69F8)
+I (..\..\Libraries\FWlib\inc\stm32f10x_adc.h)(0x536651D0)
+I (..\..\Libraries\FWlib\inc\stm32f10x_bkp.h)(0x536651D0)
+I (..\..\Libraries\FWlib\inc\stm32f10x_can.h)(0x536651D0)
+I (..\..\Libraries\FWlib\inc\stm32f10x_cec.h)(0x536651D0)
+I (..\..\Libraries\FWlib\inc\stm32f10x_crc.h)(0x536651D0)
+I (..\..\Libraries\FWlib\inc\stm32f10x_dac.h)(0x536651D0)
+I (..\..\Libraries\FWlib\inc\stm32f10x_dbgmcu.h)(0x536651D0)
+I (..\..\Libraries\FWlib\inc\stm32f10x_dma.h)(0x536651D0)
+I (..\..\Libraries\FWlib\inc\stm32f10x_exti.h)(0x536651D0)
+I (..\..\Libraries\FWlib\inc\stm32f10x_flash.h)(0x536651D0)
+I (..\..\Libraries\FWlib\inc\stm32f10x_fsmc.h)(0x536651D0)
+I (..\..\Libraries\FWlib\inc\stm32f10x_gpio.h)(0x536651D0)
+I (..\..\Libraries\FWlib\inc\stm32f10x_i2c.h)(0x536651D0)
+I (..\..\Libraries\FWlib\inc\stm32f10x_iwdg.h)(0x536651D0)
+I (..\..\Libraries\FWlib\inc\stm32f10x_pwr.h)(0x536651D0)
+I (..\..\Libraries\FWlib\inc\stm32f10x_rcc.h)(0x536651D0)
+I (..\..\Libraries\FWlib\inc\stm32f10x_rtc.h)(0x536651D0)
+I (..\..\Libraries\FWlib\inc\stm32f10x_sdio.h)(0x536651D0)
+I (..\..\Libraries\FWlib\inc\stm32f10x_spi.h)(0x536651D0)
+I (..\..\Libraries\FWlib\inc\stm32f10x_tim.h)(0x536651D0)
+I (..\..\Libraries\FWlib\inc\stm32f10x_usart.h)(0x536651D0)
+I (..\..\Libraries\FWlib\inc\stm32f10x_wwdg.h)(0x536651D0)
+I (..\..\Libraries\FWlib\inc\misc.h)(0x536651D0)
+F (..\..\User\beep\beep.h)(0x6B17ED54)()

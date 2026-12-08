@@ -1,0 +1,13 @@
+# Git installer that should not be part of the homework
+Git-2.52.0-64-bit (1)/
+
+# Keil generated user UI/layout files
+*.uvgui.*
+*.uvguix.*
+
+# Keil backup / temp files
+*.bak
+*.tmp
+*.sdf
+*.opensdf
+*.VC.db

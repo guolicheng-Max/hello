@@ -1,0 +1,19 @@
+#include "stm32f10x.h"
+#include "beep.h"
+
+/**
+  * @brief  主函数
+  * @param  无
+  * @retval 无
+  */
+int main(void)
+{
+    BEEP_Init();
+
+    while (1)
+    {
+        BEEP_TwoShortOneLong();
+    }
+}
+
+/*********************************************END OF FILE**********************/
