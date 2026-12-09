@@ -12,7 +12,7 @@ int main(void)
 
     while (1)
     {
-        BEEP_TwoShortOneLong();
+        BEEP_SOS();
     }
 }
 

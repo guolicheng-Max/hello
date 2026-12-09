@@ -68,12 +68,35 @@ void BEEP_Beep(uint32_t on_ms, uint32_t off_ms)
 }
 
 /**
-  * @brief  Pattern: short, short, long, then a longer pause.
+  * @brief  Play one Morse character. '.' = dot (1 unit), '-' = dash (3 units).
+  *         A 1-unit gap is inserted after every symbol.
   */
-void BEEP_TwoShortOneLong(void)
+static void BEEP_MorseChar(const char *code)
 {
-    BEEP_Beep(BEEP_SHORT_ON_MS, BEEP_SHORT_OFF_MS);
-    BEEP_Beep(BEEP_SHORT_ON_MS, BEEP_SHORT_OFF_MS);
-    BEEP_Beep(BEEP_LONG_ON_MS, BEEP_LONG_OFF_MS);
-    BEEP_Delay_ms(BEEP_CYCLE_GAP_MS);
+    while (*code != '\0')
+    {
+        if (*code == '.')
+        {
+            BEEP_Beep(BEEP_DOT_ON_MS, BEEP_GAP_MS);
+        }
+        else if (*code == '-')
+        {
+            BEEP_Beep(BEEP_DASH_ON_MS, BEEP_GAP_MS);
+        }
+        code++;
+    }
+}
+
+/**
+  * @brief  SOS distress signal in Morse code: ... --- ...
+  *         3 dots (S), 3 dashes (O), 3 dots (S), then a word gap.
+  */
+void BEEP_SOS(void)
+{
+    BEEP_MorseChar("...");
+    BEEP_Delay_ms(BEEP_CHAR_GAP_MS - BEEP_GAP_MS);
+    BEEP_MorseChar("---");
+    BEEP_Delay_ms(BEEP_CHAR_GAP_MS - BEEP_GAP_MS);
+    BEEP_MorseChar("...");
+    BEEP_Delay_ms(BEEP_WORD_GAP_MS - BEEP_GAP_MS);
 }
