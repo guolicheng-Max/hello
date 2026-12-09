@@ -77,6 +77,8 @@ Section Cross References
     stm32f10x_rcc.o(.ARM.exidx.text.RCC_GetITStatus) refers to stm32f10x_rcc.o(.text.RCC_GetITStatus) for [Anonymous Symbol]
     stm32f10x_rcc.o(.ARM.exidx.text.RCC_ClearITPendingBit) refers to stm32f10x_rcc.o(.text.RCC_ClearITPendingBit) for [Anonymous Symbol]
     main.o(.text.main) refers to beep.o(.text.BEEP_Init) for BEEP_Init
+    main.o(.text.main) refers to rgbled.o(.text.RGBLED_Init) for RGBLED_Init
+    main.o(.text.main) refers to rgbled.o(.text.RGBLED_ColorShow) for RGBLED_ColorShow
     main.o(.text.main) refers to beep.o(.text.BEEP_SOS) for BEEP_SOS
     main.o(.ARM.exidx.text.main) refers to main.o(.text.main) for [Anonymous Symbol]
     beep.o(.text.BEEP_Init) refers to stm32f10x_rcc.o(.text.RCC_APB2PeriphClockCmd) for RCC_APB2PeriphClockCmd
@@ -99,6 +101,19 @@ Section Cross References
     beep.o(.ARM.exidx.text.BEEP_SOS) refers to beep.o(.text.BEEP_SOS) for [Anonymous Symbol]
     beep.o(.text.BEEP_MorseChar) refers to beep.o(.text.BEEP_Beep) for BEEP_Beep
     beep.o(.ARM.exidx.text.BEEP_MorseChar) refers to beep.o(.text.BEEP_MorseChar) for [Anonymous Symbol]
+    rgbled.o(.text.RGBLED_Init) refers to stm32f10x_rcc.o(.text.RCC_APB2PeriphClockCmd) for RCC_APB2PeriphClockCmd
+    rgbled.o(.text.RGBLED_Init) refers to stm32f10x_gpio.o(.text.GPIO_Init) for GPIO_Init
+    rgbled.o(.text.RGBLED_Init) refers to rgbled.o(.text.RGBLED_Off) for RGBLED_Off
+    rgbled.o(.ARM.exidx.text.RGBLED_Init) refers to rgbled.o(.text.RGBLED_Init) for [Anonymous Symbol]
+    rgbled.o(.text.RGBLED_Off) refers to stm32f10x_gpio.o(.text.GPIO_SetBits) for GPIO_SetBits
+    rgbled.o(.ARM.exidx.text.RGBLED_Off) refers to rgbled.o(.text.RGBLED_Off) for [Anonymous Symbol]
+    rgbled.o(.text.RGBLED_On) refers to stm32f10x_gpio.o(.text.GPIO_SetBits) for GPIO_SetBits
+    rgbled.o(.text.RGBLED_On) refers to stm32f10x_gpio.o(.text.GPIO_ResetBits) for GPIO_ResetBits
+    rgbled.o(.ARM.exidx.text.RGBLED_On) refers to rgbled.o(.text.RGBLED_On) for [Anonymous Symbol]
+    rgbled.o(.text.RGBLED_ColorShow) refers to rgbled.o(.text.RGBLED_On) for RGBLED_On
+    rgbled.o(.text.RGBLED_ColorShow) refers to beep.o(.text.BEEP_Delay_ms) for BEEP_Delay_ms
+    rgbled.o(.text.RGBLED_ColorShow) refers to rgbled.o(.text.RGBLED_Off) for RGBLED_Off
+    rgbled.o(.ARM.exidx.text.RGBLED_ColorShow) refers to rgbled.o(.text.RGBLED_ColorShow) for [Anonymous Symbol]
     entry.o(.ARM.Collect$$$$00000000) refers (Special) to entry10a.o(.ARM.Collect$$$$0000000D) for __rt_final_cpp
     entry.o(.ARM.Collect$$$$00000000) refers (Special) to entry11a.o(.ARM.Collect$$$$0000000F) for __rt_final_exit
     entry.o(.ARM.Collect$$$$00000000) refers (Special) to entry7b.o(.ARM.Collect$$$$00000008) for _main_clock
@@ -252,8 +267,14 @@ Removing Unused input sections from the image.
     Removing beep.o(.ARM.exidx.text.BEEP_Beep), (8 bytes).
     Removing beep.o(.ARM.exidx.text.BEEP_SOS), (8 bytes).
     Removing beep.o(.ARM.exidx.text.BEEP_MorseChar), (8 bytes).
+    Removing rgbled.o(.text), (0 bytes).
+    Removing rgbled.o(.ARM.exidx.text.RGBLED_Init), (8 bytes).
+    Removing rgbled.o(.ARM.exidx.text.RGBLED_Off), (8 bytes).
+    Removing rgbled.o(.ARM.exidx.text.RGBLED_On), (8 bytes).
+    Removing rgbled.o(.ARM.exidx.text.RGBLED_ColorShow), (8 bytes).
+    Removing rgbled.o(.rodata..L__const.RGBLED_ColorShow.colors), (7 bytes).
 
-132 unused section(s) (total 4570 bytes) removed from the image.
+138 unused section(s) (total 4609 bytes) removed from the image.
 
 ==============================================================================
 
@@ -283,6 +304,7 @@ Image Symbol Table
     init.s                                   0x00000000   Number         0  init.o ABSOLUTE
     main.c                                   0x00000000   Number         0  main.o ABSOLUTE
     misc.c                                   0x00000000   Number         0  misc.o ABSOLUTE
+    rgbled.c                                 0x00000000   Number         0  rgbled.o ABSOLUTE
     stm32f10x_gpio.c                         0x00000000   Number         0  stm32f10x_gpio.o ABSOLUTE
     stm32f10x_rcc.c                          0x00000000   Number         0  stm32f10x_rcc.o ABSOLUTE
     system_stm32f10x.c                       0x00000000   Number         0  system_stm32f10x.o ABSOLUTE
@@ -309,18 +331,22 @@ Image Symbol Table
     [Anonymous Symbol]                       0x080004ac   Section        0  stm32f10x_gpio.o(.text.GPIO_ResetBits)
     [Anonymous Symbol]                       0x080004c0   Section        0  stm32f10x_gpio.o(.text.GPIO_SetBits)
     [Anonymous Symbol]                       0x080004d4   Section        0  stm32f10x_rcc.o(.text.RCC_APB2PeriphClockCmd)
-    SetSysClock                              0x0800050d   Thumb Code     8  system_stm32f10x.o(.text.SetSysClock)
-    [Anonymous Symbol]                       0x0800050c   Section        0  system_stm32f10x.o(.text.SetSysClock)
-    SetSysClockTo72                          0x08000515   Thumb Code   290  system_stm32f10x.o(.text.SetSysClockTo72)
-    [Anonymous Symbol]                       0x08000514   Section        0  system_stm32f10x.o(.text.SetSysClockTo72)
-    [Anonymous Symbol]                       0x08000638   Section        0  system_stm32f10x.o(.text.SystemInit)
-    [Anonymous Symbol]                       0x080006a0   Section        0  main.o(.text.main)
-    i.__scatterload_copy                     0x080006b4   Section       14  handlers.o(i.__scatterload_copy)
-    i.__scatterload_null                     0x080006c2   Section        2  handlers.o(i.__scatterload_null)
-    i.__scatterload_zeroinit                 0x080006c4   Section       14  handlers.o(i.__scatterload_zeroinit)
-    .L.str.1                                 0x080006d2   Data           4  beep.o(.rodata.str1.1)
-    [Anonymous Symbol]                       0x080006d2   Section        0  beep.o(.rodata.str1.1)
-    .L.str                                   0x080006d6   Data           4  beep.o(.rodata.str1.1)
+    [Anonymous Symbol]                       0x0800050c   Section        0  rgbled.o(.text.RGBLED_ColorShow)
+    [Anonymous Symbol]                       0x08000568   Section        0  rgbled.o(.text.RGBLED_Init)
+    [Anonymous Symbol]                       0x0800059c   Section        0  rgbled.o(.text.RGBLED_Off)
+    [Anonymous Symbol]                       0x080005b0   Section        0  rgbled.o(.text.RGBLED_On)
+    SetSysClock                              0x08000639   Thumb Code     8  system_stm32f10x.o(.text.SetSysClock)
+    [Anonymous Symbol]                       0x08000638   Section        0  system_stm32f10x.o(.text.SetSysClock)
+    SetSysClockTo72                          0x08000641   Thumb Code   290  system_stm32f10x.o(.text.SetSysClockTo72)
+    [Anonymous Symbol]                       0x08000640   Section        0  system_stm32f10x.o(.text.SetSysClockTo72)
+    [Anonymous Symbol]                       0x08000764   Section        0  system_stm32f10x.o(.text.SystemInit)
+    [Anonymous Symbol]                       0x080007cc   Section        0  main.o(.text.main)
+    i.__scatterload_copy                     0x080007e8   Section       14  handlers.o(i.__scatterload_copy)
+    i.__scatterload_null                     0x080007f6   Section        2  handlers.o(i.__scatterload_null)
+    i.__scatterload_zeroinit                 0x080007f8   Section       14  handlers.o(i.__scatterload_zeroinit)
+    .L.str.1                                 0x08000806   Data           4  beep.o(.rodata.str1.1)
+    [Anonymous Symbol]                       0x08000806   Section        0  beep.o(.rodata.str1.1)
+    .L.str                                   0x0800080a   Data           4  beep.o(.rodata.str1.1)
     STACK                                    0x20000008   Section     1024  startup_stm32f10x_hd.o(STACK)
 
     Global Symbols
@@ -425,13 +451,17 @@ Image Symbol Table
     GPIO_ResetBits                           0x080004ad   Thumb Code    20  stm32f10x_gpio.o(.text.GPIO_ResetBits)
     GPIO_SetBits                             0x080004c1   Thumb Code    20  stm32f10x_gpio.o(.text.GPIO_SetBits)
     RCC_APB2PeriphClockCmd                   0x080004d5   Thumb Code    56  stm32f10x_rcc.o(.text.RCC_APB2PeriphClockCmd)
-    SystemInit                               0x08000639   Thumb Code   102  system_stm32f10x.o(.text.SystemInit)
-    main                                     0x080006a1   Thumb Code    20  main.o(.text.main)
-    __scatterload_copy                       0x080006b5   Thumb Code    14  handlers.o(i.__scatterload_copy)
-    __scatterload_null                       0x080006c3   Thumb Code     2  handlers.o(i.__scatterload_null)
-    __scatterload_zeroinit                   0x080006c5   Thumb Code    14  handlers.o(i.__scatterload_zeroinit)
-    Region$$Table$$Base                      0x080006dc   Number         0  anon$$obj.o(Region$$Table)
-    Region$$Table$$Limit                     0x080006fc   Number         0  anon$$obj.o(Region$$Table)
+    RGBLED_ColorShow                         0x0800050d   Thumb Code    92  rgbled.o(.text.RGBLED_ColorShow)
+    RGBLED_Init                              0x08000569   Thumb Code    52  rgbled.o(.text.RGBLED_Init)
+    RGBLED_Off                               0x0800059d   Thumb Code    18  rgbled.o(.text.RGBLED_Off)
+    RGBLED_On                                0x080005b1   Thumb Code   136  rgbled.o(.text.RGBLED_On)
+    SystemInit                               0x08000765   Thumb Code   102  system_stm32f10x.o(.text.SystemInit)
+    main                                     0x080007cd   Thumb Code    28  main.o(.text.main)
+    __scatterload_copy                       0x080007e9   Thumb Code    14  handlers.o(i.__scatterload_copy)
+    __scatterload_null                       0x080007f7   Thumb Code     2  handlers.o(i.__scatterload_null)
+    __scatterload_zeroinit                   0x080007f9   Thumb Code    14  handlers.o(i.__scatterload_zeroinit)
+    Region$$Table$$Base                      0x08000810   Number         0  anon$$obj.o(Region$$Table)
+    Region$$Table$$Limit                     0x08000830   Number         0  anon$$obj.o(Region$$Table)
     SystemCoreClock                          0x20000000   Data           4  system_stm32f10x.o(.data.SystemCoreClock)
     __initial_sp                             0x20000408   Data           0  startup_stm32f10x_hd.o(STACK)
 
@@ -443,24 +473,24 @@ Memory Map of the image
 
   Image Entry point : 0x08000131
 
-  Load Region LR_IROM1 (Base: 0x08000000, Size: 0x00000708, Max: 0x00080000, ABSOLUTE)
+  Load Region LR_IROM1 (Base: 0x08000000, Size: 0x00000838, Max: 0x00080000, ABSOLUTE)
 
-    Execution Region ER_IROM1 (Exec base: 0x08000000, Load base: 0x08000000, Size: 0x000006fc, Max: 0x00080000, ABSOLUTE)
+    Execution Region ER_IROM1 (Exec base: 0x08000000, Load base: 0x08000000, Size: 0x00000830, Max: 0x00080000, ABSOLUTE)
 
     Exec Addr    Load Addr    Size         Type   Attr      Idx    E Section Name        Object
 
     0x08000000   0x08000000   0x00000130   Data   RO            3    RESET               startup_stm32f10x_hd.o
-    0x08000130   0x08000130   0x00000000   Code   RO          191  * .ARM.Collect$$$$00000000  mc_w.l(entry.o)
-    0x08000130   0x08000130   0x00000004   Code   RO          194    .ARM.Collect$$$$00000001  mc_w.l(entry2.o)
-    0x08000134   0x08000134   0x00000004   Code   RO          197    .ARM.Collect$$$$00000004  mc_w.l(entry5.o)
-    0x08000138   0x08000138   0x00000000   Code   RO          199    .ARM.Collect$$$$00000008  mc_w.l(entry7b.o)
-    0x08000138   0x08000138   0x00000000   Code   RO          201    .ARM.Collect$$$$0000000A  mc_w.l(entry8b.o)
-    0x08000138   0x08000138   0x00000008   Code   RO          202    .ARM.Collect$$$$0000000B  mc_w.l(entry9a.o)
-    0x08000140   0x08000140   0x00000000   Code   RO          204    .ARM.Collect$$$$0000000D  mc_w.l(entry10a.o)
-    0x08000140   0x08000140   0x00000000   Code   RO          206    .ARM.Collect$$$$0000000F  mc_w.l(entry11a.o)
-    0x08000140   0x08000140   0x00000004   Code   RO          195    .ARM.Collect$$$$00002712  mc_w.l(entry2.o)
+    0x08000130   0x08000130   0x00000000   Code   RO          207  * .ARM.Collect$$$$00000000  mc_w.l(entry.o)
+    0x08000130   0x08000130   0x00000004   Code   RO          210    .ARM.Collect$$$$00000001  mc_w.l(entry2.o)
+    0x08000134   0x08000134   0x00000004   Code   RO          213    .ARM.Collect$$$$00000004  mc_w.l(entry5.o)
+    0x08000138   0x08000138   0x00000000   Code   RO          215    .ARM.Collect$$$$00000008  mc_w.l(entry7b.o)
+    0x08000138   0x08000138   0x00000000   Code   RO          217    .ARM.Collect$$$$0000000A  mc_w.l(entry8b.o)
+    0x08000138   0x08000138   0x00000008   Code   RO          218    .ARM.Collect$$$$0000000B  mc_w.l(entry9a.o)
+    0x08000140   0x08000140   0x00000000   Code   RO          220    .ARM.Collect$$$$0000000D  mc_w.l(entry10a.o)
+    0x08000140   0x08000140   0x00000000   Code   RO          222    .ARM.Collect$$$$0000000F  mc_w.l(entry11a.o)
+    0x08000140   0x08000140   0x00000004   Code   RO          211    .ARM.Collect$$$$00002712  mc_w.l(entry2.o)
     0x08000144   0x08000144   0x00000024   Code   RO            4    .text               startup_stm32f10x_hd.o
-    0x08000168   0x08000168   0x00000030   Code   RO          208    .text               mc_w.l(init.o)
+    0x08000168   0x08000168   0x00000030   Code   RO          224    .text               mc_w.l(init.o)
     0x08000198   0x08000198   0x00000034   Code   RO          178    .text.BEEP_Beep     beep.o
     0x080001cc   0x080001cc   0x00000090   Code   RO          176    .text.BEEP_Delay_ms  beep.o
     0x0800025c   0x0800025c   0x0000003e   Code   RO          170    .text.BEEP_Init     beep.o
@@ -472,26 +502,31 @@ Memory Map of the image
     0x080004ac   0x080004ac   0x00000014   Code   RO           63    .text.GPIO_ResetBits  stm32f10x_gpio.o
     0x080004c0   0x080004c0   0x00000014   Code   RO           61    .text.GPIO_SetBits  stm32f10x_gpio.o
     0x080004d4   0x080004d4   0x00000038   Code   RO          132    .text.RCC_APB2PeriphClockCmd  stm32f10x_rcc.o
-    0x0800050c   0x0800050c   0x00000008   Code   RO           13    .text.SetSysClock   system_stm32f10x.o
-    0x08000514   0x08000514   0x00000122   Code   RO           17    .text.SetSysClockTo72  system_stm32f10x.o
-    0x08000636   0x08000636   0x00000002   PAD
-    0x08000638   0x08000638   0x00000066   Code   RO           11    .text.SystemInit    system_stm32f10x.o
-    0x0800069e   0x0800069e   0x00000002   PAD
-    0x080006a0   0x080006a0   0x00000014   Code   RO          161    .text.main          main.o
-    0x080006b4   0x080006b4   0x0000000e   Code   RO          212    i.__scatterload_copy  mc_w.l(handlers.o)
-    0x080006c2   0x080006c2   0x00000002   Code   RO          213    i.__scatterload_null  mc_w.l(handlers.o)
-    0x080006c4   0x080006c4   0x0000000e   Code   RO          214    i.__scatterload_zeroinit  mc_w.l(handlers.o)
-    0x080006d2   0x080006d2   0x00000008   Data   RO          184    .rodata.str1.1      beep.o
-    0x080006da   0x080006da   0x00000002   PAD
-    0x080006dc   0x080006dc   0x00000020   Data   RO          211    Region$$Table       anon$$obj.o
+    0x0800050c   0x0800050c   0x0000005c   Code   RO          198    .text.RGBLED_ColorShow  rgbled.o
+    0x08000568   0x08000568   0x00000034   Code   RO          192    .text.RGBLED_Init   rgbled.o
+    0x0800059c   0x0800059c   0x00000012   Code   RO          194    .text.RGBLED_Off    rgbled.o
+    0x080005ae   0x080005ae   0x00000002   PAD
+    0x080005b0   0x080005b0   0x00000088   Code   RO          196    .text.RGBLED_On     rgbled.o
+    0x08000638   0x08000638   0x00000008   Code   RO           13    .text.SetSysClock   system_stm32f10x.o
+    0x08000640   0x08000640   0x00000122   Code   RO           17    .text.SetSysClockTo72  system_stm32f10x.o
+    0x08000762   0x08000762   0x00000002   PAD
+    0x08000764   0x08000764   0x00000066   Code   RO           11    .text.SystemInit    system_stm32f10x.o
+    0x080007ca   0x080007ca   0x00000002   PAD
+    0x080007cc   0x080007cc   0x0000001c   Code   RO          161    .text.main          main.o
+    0x080007e8   0x080007e8   0x0000000e   Code   RO          228    i.__scatterload_copy  mc_w.l(handlers.o)
+    0x080007f6   0x080007f6   0x00000002   Code   RO          229    i.__scatterload_null  mc_w.l(handlers.o)
+    0x080007f8   0x080007f8   0x0000000e   Code   RO          230    i.__scatterload_zeroinit  mc_w.l(handlers.o)
+    0x08000806   0x08000806   0x00000008   Data   RO          184    .rodata.str1.1      beep.o
+    0x0800080e   0x0800080e   0x00000002   PAD
+    0x08000810   0x08000810   0x00000020   Data   RO          227    Region$$Table       anon$$obj.o
 
 
-    Execution Region RW_IRAM1 (Exec base: 0x20000000, Load base: 0x08000700, Size: 0x00000408, Max: 0x00010000, ABSOLUTE)
+    Execution Region RW_IRAM1 (Exec base: 0x20000000, Load base: 0x08000830, Size: 0x00000408, Max: 0x00010000, ABSOLUTE)
 
     Exec Addr    Load Addr    Size         Type   Attr      Idx    E Section Name        Object
 
-    0x20000000   0x08000700   0x00000004   Data   RW           19    .data.SystemCoreClock  system_stm32f10x.o
-    0x20000004   0x08000704   0x00000004   PAD
+    0x20000000   0x08000830   0x00000004   Data   RW           19    .data.SystemCoreClock  system_stm32f10x.o
+    0x20000004   0x08000834   0x00000004   PAD
     0x20000008        -       0x00000400   Zero   RW            1    STACK               startup_stm32f10x_hd.o
 
 
@@ -503,16 +538,17 @@ Image component sizes
       Code (inc. data)   RO Data    RW Data    ZI Data      Debug   Object Name
 
        394          0          8          0          0       2592   beep.o
-        20          0          0          0          0        397   main.o
+        28          0          0          0          0        399   main.o
+       298          8          0          0          0       2316   rgbled.o
         36          8        304          0       1024        852   startup_stm32f10x_hd.o
        430          0          0          0          0       5489   stm32f10x_gpio.o
         56          0          0          0          0       6817   stm32f10x_rcc.o
        400          0          0          4          0       2701   system_stm32f10x.o
 
     ----------------------------------------------------------------------
-      1344          8        346          4       1028      18848   Object Totals
+      1652         16        346          4       1028      21166   Object Totals
          0          0         32          0          0          0   (incl. Generated)
-         8          0          2          0          4          0   (incl. Padding)
+        10          0          2          0          4          0   (incl. Padding)
 
     ----------------------------------------------------------------------
 
@@ -549,15 +585,15 @@ Image component sizes
 
       Code (inc. data)   RO Data    RW Data    ZI Data      Debug   
 
-      1442         26        346          4       1028      18988   Grand Totals
-      1442         26        346          4       1028      18988   ELF Image Totals
-      1442         26        346          4          0          0   ROM Totals
+      1750         34        346          4       1028      21286   Grand Totals
+      1750         34        346          4       1028      21286   ELF Image Totals
+      1750         34        346          4          0          0   ROM Totals
 
 ==============================================================================
 
-    Total RO  Size (Code + RO Data)                 1788 (   1.75kB)
+    Total RO  Size (Code + RO Data)                 2096 (   2.05kB)
     Total RW  Size (RW Data + ZI Data)              1032 (   1.01kB)
-    Total ROM Size (Code + RO Data + RW Data)       1792 (   1.75kB)
+    Total ROM Size (Code + RO Data + RW Data)       2100 (   2.05kB)
 
 ==============================================================================
 

@@ -6,6 +6,7 @@
 "..\..\output\stm32f10x_rcc.o"
 "..\..\output\main.o"
 "..\..\output\beep.o"
+"..\..\output\rgbled.o"
 --library_type=microlib --strict --scatter "..\..\Output\Hex_ZH.sct"
 --summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
 --info sizes --info totals --info unused --info veneers

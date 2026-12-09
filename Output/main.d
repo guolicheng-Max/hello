@@ -23,4 +23,5 @@
   ..\..\Libraries\FWlib\inc\stm32f10x_tim.h \
   ..\..\Libraries\FWlib\inc\stm32f10x_usart.h \
   ..\..\Libraries\FWlib\inc\stm32f10x_wwdg.h \
-  ..\..\Libraries\FWlib\inc\misc.h ..\..\User\beep\beep.h
+  ..\..\Libraries\FWlib\inc\misc.h ..\..\User\beep\beep.h \
+  ..\..\User\rgbled\rgbled.h
