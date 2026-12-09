@@ -2,7 +2,7 @@
 #include "beep.h"
 
 /**
-  * @brief  主函数
+  * @brief  主函数 - 作业1：蜂鸣器 SOS 求救信号
   * @param  无
   * @retval 无
   */
@@ -12,7 +12,7 @@ int main(void)
 
     while (1)
     {
-        BEEP_TwoShortOneLong();
+        BEEP_SOS();
     }
 }
 

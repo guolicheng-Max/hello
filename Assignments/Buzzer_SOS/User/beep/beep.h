@@ -11,18 +11,21 @@
 #define BEEP_ON()             GPIO_SetBits(BEEP_GPIO_PORT, BEEP_GPIO_PIN)
 #define BEEP_OFF()            GPIO_ResetBits(BEEP_GPIO_PORT, BEEP_GPIO_PIN)
 
-/* Timing of the "two short, one long" pattern, in milliseconds */
-#define BEEP_SHORT_ON_MS      150
-#define BEEP_SHORT_OFF_MS     150
-#define BEEP_LONG_ON_MS       600
-#define BEEP_LONG_OFF_MS      800
-#define BEEP_CYCLE_GAP_MS     1200
+/* Morse code timing: 1 unit = 150 ms
+   dot = 1 unit, dash = 3 units,
+   symbol gap = 1 unit, character gap = 3 units, word gap = 7 units */
+#define BEEP_UNIT_MS          150
+#define BEEP_DOT_ON_MS        (BEEP_UNIT_MS)
+#define BEEP_DASH_ON_MS       (3 * BEEP_UNIT_MS)
+#define BEEP_GAP_MS           (BEEP_UNIT_MS)
+#define BEEP_CHAR_GAP_MS      (3 * BEEP_UNIT_MS)
+#define BEEP_WORD_GAP_MS      (7 * BEEP_UNIT_MS)
 
 void BEEP_Init(void);
 void BEEP_On(void);
 void BEEP_Off(void);
 void BEEP_Delay_ms(uint32_t ms);
 void BEEP_Beep(uint32_t on_ms, uint32_t off_ms);
-void BEEP_TwoShortOneLong(void);
+void BEEP_SOS(void);
 
 #endif /* __BEEP_H */
