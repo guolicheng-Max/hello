@@ -1,0 +1,23 @@
+{
+  "configurations": [
+    {
+      "name": "STM32F103",
+      "includePath": [
+        "${workspaceFolder}/User",
+        "${workspaceFolder}/User/beep",
+        "${workspaceFolder}/Libraries/CMSIS",
+        "${workspaceFolder}/Libraries/FWlib/inc",
+        "${workspaceFolder}/Libraries/FWlib/src"
+      ],
+      "defines": [
+        "STM32F10X_HD",
+        "USE_STDPERIPH_DRIVER"
+      ],
+      "compilerPath": "C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/14.3 rel1/bin/arm-none-eabi-gcc.exe",
+      "cStandard": "c11",
+      "cppStandard": "c++11",
+      "intelliSenseMode": "gcc-arm"
+    }
+  ],
+  "version": 4
+}
